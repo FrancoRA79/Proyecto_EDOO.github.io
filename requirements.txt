@@ -1,0 +1,1 @@
+no se requieren paquetes externos (solo biblioteca estándar de Python 3)
