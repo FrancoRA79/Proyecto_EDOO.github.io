@@ -1,0 +1,8 @@
+Datos sintéticos del simulador de evacuación (sin datos personales)
+Fecha de generación: 2026-12-05 19:18
+Semilla: 2026
+Ambientes: 10000
+Conexiones: 14999
+Distribución: tipos y pabellones al azar uniforme; ambientes 1 y 2 son salidas;
+red conectada (árbol aleatorio + n/2 conexiones extra); ~10 % de conexiones bloqueadas;
+n/5 incidencias con prioridad 1-5; ocupación 0-40 personas por ambiente.
